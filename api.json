@@ -1,0 +1,79 @@
+{
+    "imoveis": [
+        {
+            "id": 1,
+            "endereco": "Rua cidade ecológica",
+            "numero": 34,
+            "complemento": "ap 704",
+            "bairro": "Siqueira",
+            "cidade": "Fortaleza",
+            "estado": "Ceará",
+            "cep": "60543345",
+            "metragem": 74,
+            "quartos": 3,
+            "garagem": 2,
+            "banheiros": 2,
+            "descricao": "Casa pra alugar, 500m² Excelente casa à venda ou Locação",
+            "imagem": "https://images.homify.com/v1443654352/p/photo/image/960352/Imativa_Casa_Carrasco_0013.jpg",
+            "valor": 5000,
+            "tipo": "casa",
+            "modalidade": "alugar",
+            "usuario": {
+                "id": 1,
+                "nome": "João Paulo",
+                "email": "joao.p@gmail.com",
+                "telefone": "(85) 00000-9999"
+            }
+        },
+        {
+            "id": 2,
+            "endereco": "Rua da felicidade",
+            "numero": 500,
+            "complemento": null,
+            "bairro": "Cambeba",
+            "cidade": "Fortaleza",
+            "estado": "Ceará",
+            "cep": "60999000",
+            "metragem": 45,
+            "quartos": 2,
+            "garagem": 1,
+            "banheiros": 1,
+            "descricao": "Casa pra alugar, 500m² Excelente casa à venda ou Locação",
+            "imagem": "https://imgs1.cdn-imobibrasil.com.br/imagens/imoveis/2024050409172004136.jpg",
+            "valor": 1300,
+            "tipo": "apartamento",
+            "modalidade": "alugar",
+            "usuario": {
+                "id": 1,
+                "nome": "Eduardo",
+                "email": "eduardo@gmail.com",
+                "telefone": "(85) 00000-9999"
+            }
+        },
+        {
+            "id": 3,
+            "endereco": "Av da paixao",
+            "numero": 1056,
+            "complemento": null,
+            "bairro": "Aldeota",
+            "cidade": "Fortaleza",
+            "estado": "Ceará",
+            "cep": "60888000",
+            "metragem": 200,
+            "quartos": 5,
+            "garagem": 3,
+            "banheiros": 4,
+            "descricao": "Casa pra alugar, 500m² Excelente casa à venda ou Locação",
+            "imagem": "https://cf.bstatic.com/xdata/images/hotel/max1024x768/602045013.jpg?k=28d8c0a0f070c6f98746615ce35f7b27dbc0cbc70fe7b865009e3f4f3a4e06d0&o=",
+            "valor": 2500000,
+            "tipo": "apartamento",
+            "modalidade": "vender",
+            "usuario": {
+                "id": 1,
+                "nome": "Jonas",
+                "email": "jonas@gmail.com",
+                "telefone": "(85) 99999-9999"
+            }
+        }
+    ]
+}
